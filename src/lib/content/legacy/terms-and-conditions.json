@@ -1,0 +1,267 @@
+{
+  "slug": "terms-and-conditions",
+  "title": "Terms and Conditions",
+  "pageTitle": "Terms and Conditions",
+  "metaDescription": "By accessing and using the website yaacreations.com or engaging Yaa Creations for any software development services, you agree to be bound by these Terms and",
+  "published": null,
+  "datePublished": "2026-03-03T13:09:57+00:00",
+  "dateModified": "2026-03-03T13:16:08+00:00",
+  "blocks": [
+    {
+      "t": "h3",
+      "text": "1. Acceptance of Terms"
+    },
+    {
+      "t": "p",
+      "text": "By accessing and using the website yaacreations.com or engaging Yaa Creations for any software development services, you agree to be bound by these Terms and Conditions (“Terms”). These Terms apply to all visitors, clients, and users of our website and services. If you do not agree with any part of these Terms, you must not use our website or services."
+    },
+    {
+      "t": "h3",
+      "text": "2. About Yaa Creations"
+    },
+    {
+      "t": "p",
+      "text": "Yaa Creations is a custom software development company registered in Rasipuram, Tamil Nadu, India. We specialize in custom software development, mobile app development, web application development, UI/UX design, AI/ML development, staff augmentation, and maintenance & support services for clients in India, Singapore, and Canada."
+    },
+    {
+      "t": "h3",
+      "text": "3. Services"
+    },
+    {
+      "t": "h3",
+      "text": "3.1 Scope of Services"
+    },
+    {
+      "t": "p",
+      "text": "Yaa Creations provides technology services including but not limited to:"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "Custom Software Development",
+        "Mobile App Development (iOS & Android)",
+        "Web Application Development",
+        "UI/UX Design",
+        "AI / ML Development Services",
+        "Staff Augmentation",
+        "Software Maintenance & Support"
+      ]
+    },
+    {
+      "t": "h3",
+      "text": "3.2 Service Agreements"
+    },
+    {
+      "t": "p",
+      "text": "All service engagements are governed by a separate written agreement, Statement of Work (SOW), or Service Level Agreement (SLA) signed between Yaa Creations and the client. In the event of any conflict between these Terms and a signed agreement, the signed agreement shall prevail."
+    },
+    {
+      "t": "h3",
+      "text": "3.3 Project Deliverables"
+    },
+    {
+      "t": "p",
+      "text": "Yaa Creations will use commercially reasonable efforts to deliver services as agreed. Timelines are estimates and may be subject to change due to scope changes, client delays, or unforeseen technical challenges. Significant changes in scope must be agreed upon in writing and may affect timelines and pricing."
+    },
+    {
+      "t": "h3",
+      "text": "4. Website Use"
+    },
+    {
+      "t": "h3",
+      "text": "4.1 Permitted Use"
+    },
+    {
+      "t": "p",
+      "text": "You may use our website for lawful purposes only. You agree not to:"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "Transmit any harmful, offensive, or illegal content",
+        "Attempt to gain unauthorized access to any part of our website or systems",
+        "Disrupt or interfere with the website’s functionality or security",
+        "Use automated tools to scrape or extract data from our website without written consent",
+        "Impersonate Yaa Creations or any employee or representative"
+      ]
+    },
+    {
+      "t": "h3",
+      "text": "4.2 Account Responsibility"
+    },
+    {
+      "t": "p",
+      "text": "If you are provided with login credentials to access client portals or project management tools, you are responsible for maintaining the confidentiality of those credentials and for all activities conducted under your account."
+    },
+    {
+      "t": "h3",
+      "text": "5. Intellectual Property"
+    },
+    {
+      "t": "h3",
+      "text": "5.1 Our Intellectual Property"
+    },
+    {
+      "t": "p",
+      "text": "All content on this website — including but not limited to text, graphics, logos, images, product names, and software — is the exclusive property of Yaa Creations or its licensors and is protected by applicable intellectual property laws. You may not reproduce, distribute, or create derivative works without our prior written consent."
+    },
+    {
+      "t": "h3",
+      "text": "5.2 Client-Owned Deliverables"
+    },
+    {
+      "t": "p",
+      "text": "Upon full payment of all applicable fees, the client will own the intellectual property rights to the custom software deliverables developed specifically for them, as outlined in the project agreement. Any pre-existing or third-party components, open-source libraries, or Yaa Creations’ proprietary tools used in the project will remain the property of their respective owners."
+    },
+    {
+      "t": "h3",
+      "text": "5.3 Portfolio Rights"
+    },
+    {
+      "t": "p",
+      "text": "Yaa Creations reserves the right to reference the client’s name and project type in our portfolio, case studies, or marketing materials unless the client explicitly requests otherwise in writing."
+    },
+    {
+      "t": "h3",
+      "text": "6. Payments & Billing"
+    },
+    {
+      "t": "p",
+      "text": "Payment terms, rates, and billing schedules are defined in each project’s service agreement. General conditions include:"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "Invoices are due within the timeframe specified in the project agreement (typically 15–30 days)",
+        "Late payments may attract interest charges as specified in the agreement",
+        "Yaa Creations reserves the right to pause or suspend work on overdue accounts",
+        "All fees are exclusive of applicable taxes (GST/HST/GST-Singapore) unless stated otherwise"
+      ]
+    },
+    {
+      "t": "h3",
+      "text": "7. Confidentiality"
+    },
+    {
+      "t": "p",
+      "text": "Both parties agree to keep confidential all proprietary and sensitive business information shared during the course of the engagement. Confidentiality obligations will be governed by the Non-Disclosure Agreement (NDA) or confidentiality clause in the project agreement. This obligation survives the termination of the service relationship."
+    },
+    {
+      "t": "h3",
+      "text": "8. Warranties & Disclaimer"
+    },
+    {
+      "t": "h3",
+      "text": "8.1 Service Warranty"
+    },
+    {
+      "t": "p",
+      "text": "Yaa Creations warrants that services will be performed in a professional and workmanlike manner consistent with industry standards. We provide a defect correction warranty period as specified in each service agreement."
+    },
+    {
+      "t": "h3",
+      "text": "8.2 Website Disclaimer"
+    },
+    {
+      "t": "p",
+      "text": "The website and its content are provided on an ‘as is’ and ‘as available’ basis without any warranties of any kind, either express or implied. We do not warrant that the website will be uninterrupted, error-free, or free of viruses or other harmful components."
+    },
+    {
+      "t": "h3",
+      "text": "9. Limitation of Liability"
+    },
+    {
+      "t": "p",
+      "text": "To the fullest extent permitted by law, Yaa Creations shall not be liable for any indirect, incidental, special, consequential, or punitive damages arising out of or related to the use of our website or services. Our total liability for any claim arising from a service agreement shall not exceed the total fees paid by the client in the three (3) months preceding the claim."
+    },
+    {
+      "t": "h3",
+      "text": "10. Indemnification"
+    },
+    {
+      "t": "p",
+      "text": "You agree to indemnify, defend, and hold harmless Yaa Creations and its directors, employees, and agents from any claims, damages, liabilities, costs, or expenses (including legal fees) arising from: (a) your use of the website; (b) your violation of these Terms; or (c) your infringement of any third-party rights."
+    },
+    {
+      "t": "h3",
+      "text": "11. Termination"
+    },
+    {
+      "t": "h3",
+      "text": "11.1 By Client"
+    },
+    {
+      "t": "p",
+      "text": "Clients may terminate a service engagement in accordance with the termination provisions in the project agreement. Fees for work completed to the date of termination remain payable."
+    },
+    {
+      "t": "h3",
+      "text": "11.2 By Yaa Creations"
+    },
+    {
+      "t": "p",
+      "text": "Yaa Creations may suspend or terminate services with written notice if: (a) the client breaches these Terms or the project agreement and fails to remedy the breach within 14 days; (b) the client becomes insolvent; or (c) circumstances arise beyond our reasonable control that prevent service delivery."
+    },
+    {
+      "t": "h3",
+      "text": "12. Force Majeure"
+    },
+    {
+      "t": "p",
+      "text": "Yaa Creations shall not be liable for delays or failure to perform obligations due to causes beyond our reasonable control, including but not limited to acts of God, natural disasters, internet outages, power failures, government actions, pandemics, or cyberattacks. We will notify affected clients promptly and make reasonable efforts to resume normal operations."
+    },
+    {
+      "t": "h3",
+      "text": "13. Governing Law & Dispute Resolution"
+    },
+    {
+      "t": "p",
+      "text": "These Terms are governed by and construed in accordance with the laws of India. Any disputes arising from these Terms or services rendered shall first be attempted to be resolved through good-faith negotiation. If unresolved within 30 days, disputes shall be subject to arbitration or the exclusive jurisdiction of the courts in Tamil Nadu, India."
+    },
+    {
+      "t": "h3",
+      "text": "14. Changes to These Terms"
+    },
+    {
+      "t": "p",
+      "text": "We reserve the right to modify these Terms at any time. Updated Terms will be posted on this page with a revised ‘Last Updated’ date. Continued use of our website or services after the changes take effect constitutes your acceptance of the revised Terms."
+    },
+    {
+      "t": "h3",
+      "text": "15. Severability"
+    },
+    {
+      "t": "p",
+      "text": "If any provision of these Terms is found to be invalid or unenforceable by a court of competent jurisdiction, that provision will be modified to the minimum extent necessary to make it enforceable, and the remaining provisions will continue in full force and effect."
+    },
+    {
+      "t": "h3",
+      "text": "16. Entire Agreement"
+    },
+    {
+      "t": "p",
+      "text": "These Terms, together with any signed project agreements, SOWs, and NDAs, constitute the entire agreement between you and Yaa Creations regarding the use of our website and services, and supersede all prior agreements and understandings."
+    },
+    {
+      "t": "h3",
+      "text": "17. Contact Us"
+    },
+    {
+      "t": "p",
+      "text": "For any questions or concerns regarding these Terms and Conditions, please contact us:"
+    },
+    {
+      "t": "p",
+      "text": "Yaa Creations"
+    },
+    {
+      "t": "ul",
+      "items": [
+        "Website: www.yaacreations.com",
+        "Email: info@yaacreations.com",
+        "Phone: +91-9080185828",
+        "Location: Rasipuram, Tamil Nadu, India"
+      ]
+    }
+  ]
+}
